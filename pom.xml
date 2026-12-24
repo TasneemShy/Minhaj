@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.1</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.example</groupId>
@@ -93,7 +93,7 @@
         <dependency>
             <groupId>com.bucket4j</groupId>
             <artifactId>bucket4j_jdk17-core</artifactId>
-            <version>8.21.0</version>
+            <version>8.23.0</version>
         </dependency>
         <dependency>
             <groupId>com.github.ben-manes.caffeine</groupId>
@@ -109,7 +109,7 @@
         <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-            <version>3.1.1</version>
+            <version>3.3.0</version>
         </dependency>
 
         <dependency>
@@ -169,12 +169,12 @@
             </plugin>
 
             <!-- Coverage report in target/site/jacoco (HTML + jacoco.csv). Report only, no threshold.
-                 0.8.15 is the latest release on Maven Central; JaCoCo must be recent to read Java 25 class files.
+                 JaCoCo must be recent to read Java 25 class files.
                  prepare-agent sets the argLine property that Surefire picks up (the build sets no argLine of its own). -->
             <plugin>
                 <groupId>org.jacoco</groupId>
                 <artifactId>jacoco-maven-plugin</artifactId>
-                <version>0.8.15</version>
+                <version>0.8.16</version>
                 <configuration>
                     <excludes>
                         <!-- Only SpringApplication.run(...): no logic, and it is never executed by the tests -->
